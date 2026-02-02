@@ -1,0 +1,14 @@
+{
+    "name": "agronova/inventory-system",
+    "description": "Sistema de Control y Seguimiento de Inventario para AgroNova S.A.C.",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.0"
+    }
+}
